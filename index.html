@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta Quest 3S | El Futuro es Hoy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --blue: #0081fb; --black: #000; --white: #ffffff; --glass: rgba(255, 255, 255, 0.05); }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--black); color: var(--white); font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+
+        /* --- NAVEGACIÓN PRO --- */
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 20px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; backdrop-filter: blur(30px); border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .logo { font-weight: 800; font-size: 1.2rem; letter-spacing: -1px; }
+
+        /* --- HERO: IMPACTO TOTAL --- */
+        .hero {
+            height: 100vh; position: relative; display: flex; align-items: center; justify-content: center;
+            background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #000 100%);
+        }
+        .hero-title { text-align: center; z-index: 2; }
+        h1 { font-size: clamp(3rem, 15vw, 12rem); font-weight: 800; line-height: 0.8; letter-spacing: -6px; margin-bottom: 20px; }
+        .gradient-text { background: linear-gradient(180deg, #fff 0%, #444 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* --- SECCIÓN: ¿QUÉ ES ESTO? (CONCEPTO) --- */
+        .discovery { padding: 150px 10%; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+        .discovery h2 { font-size: 4rem; font-weight: 700; line-height: 1; margin-bottom: 30px; }
+        .discovery p { font-size: 1.4rem; color: #86868b; line-height: 1.6; }
+
+        /* --- COMPARADOR INTERACTIVO (WOW FACTOR) --- */
+        .compare-container {
+            padding: 100px 5%; background: #050505; text-align: center;
+        }
+        .split-viewer {
+            position: relative; width: 100%; max-width: 1100px; height: 600px; margin: 50px auto;
+            border-radius: 40px; overflow: hidden; box-shadow: 0 50px 1
